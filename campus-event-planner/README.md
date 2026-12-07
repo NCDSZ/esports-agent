@@ -21,7 +21,7 @@
 | 日程排期、午休避让 | `lib/schedule.mjs` | 时间算术必须自洽 |
 | 背景、目标、文案措辞 | Agent 按知识库写 | 需要判断，用规则约束而非计算 |
 
-代价是灵活性下降（文案是模板初稿），收益是**每一步都能被断言**。105 条测试就是在守这条线。
+代价是灵活性下降（文案是模板初稿），收益是**每一步都能被断言**。107 条测试就是在守这条线。
 
 ## 二、目录结构
 
@@ -45,14 +45,22 @@ campus-event-planner/
 │   ├── promo.mjs               # 文案引擎（模板 + 插值）
 │   ├── schedule.mjs            # 日程引擎（纯函数）
 │   ├── plan.mjs                # 总装 + HTML 渲染
+│   ├── format.mjs              # 赛制自洽校验（纯函数，电竞新增）
 │   └── cli.mjs                 # 参数解析 + 退出码约定
 ├── scripts/
 │   ├── run-planner.mjs         # 编排器（CLI 入口）
 │   ├── export_excel_budget.py  # 预算表（openpyxl，带柱状图）
 │   ├── export_excel_risk.py    # 风险预案（openpyxl，5×5 矩阵着色）
 │   └── export_pptx_promo.py    # 宣传方案（python-pptx，9 页）
-├── examples/basketball.json    # 示例输入：96 人篮球迎新杯
-├── test/                       # 105 条测试（含 7 条端到端）
+├── examples/
+│   ├── basketball.json         # 示例输入：96 人篮球迎新杯
+│   └── esports.json            # 示例输入：王者荣耀城市赛（电竞新增）
+├── templates/
+│   └── default_esports.json    # LLM 兜底模板（电竞新增）
+├── eval/                       # 模型评测：15 条 golden 需求（电竞新增）
+├── extract.py                  # LLM 抽取 + 定位/招商成文（电竞新增）
+├── run.sh                      # 一键串联 extract.py → run-planner.mjs（电竞新增）
+├── test/                       # 107 条测试（含 7 条端到端 + 2 条电竞骨架）
 └── Agent办公实践AI校园活动策划团队实践作品/   # 交付归档（手册要求的文件夹）
 ```
 
@@ -127,8 +135,8 @@ node --test test/*.test.mjs
 
 ```
 $ node --test test/*.test.mjs
-# tests 105
-# pass 105
+# tests 107
+# pass 107
 # fail 0
 ```
 

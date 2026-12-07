@@ -456,9 +456,20 @@ buildMultiDaySchedule({ days: [{date,start,end,slots}] })
 
 ### 8.1 仓库结构（单一仓库）
 
-- 一个仓库 `NCDSZ/esports-agent` 装全部：`docs/`（文档）+ `campus-event-planner/`（引擎代码）+ `scripts/` + `outputs/`。
+```
+NCDSZ/esports-agent/
+├── docs/                          # PRD / TDD / WBS + archive 旧版本
+├── campus-event-planner/          # 引擎（唯一真跑；改动面见 §5.3）
+├── EKAM_/                         # 参考：LLM 调用模式（只抄不跑，零改动）
+├── dev-event-organizer-skills/    # 参考：招商知识源（只读，零改动）
+├── scripts/                       # 一次性生成器（export_wbs.py / gantt.py 等）
+├── outputs/                       # 已产出产物（WBS xlsx / 甘特图 / 项目 xml）
+└── .gitignore
+```
+
+- 一个仓库 `NCDSZ/esports-agent` 装全部：`docs/`（文档）+ `campus-event-planner/`（引擎代码）+ `EKAM_` + `dev-event-organizer-skills`（参考来源）+ `scripts/` + `outputs/`。
 - 5 人 clone 同一仓库，各改自己的文件（见 8.2），push 上去互相同步。
-- `campus-event-planner/` 已从 `.gitignore` 移除并纳入本仓库；其内层第三方 `.git` 已删除。
+- 三个参考来源（`campus-event-planner/`、`EKAM_`、`dev-event-organizer-skills`）均已删除内层 `.git` 并纳入本仓库，团队 clone 一次即全有；原独立 remote 仍可追溯（EKAM_→neha23jk/EKAM_、skills→samber/dev-event-organizer-skills）。
 
 ### 8.2 分工与文件所有权（对齐 WBS）
 

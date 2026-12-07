@@ -1,6 +1,6 @@
 # WBS（工作分解结构）· 电竞赛事资料产出智能体
 
-> 配套 PRD v3.0 · TDD v3.0 · 2026-12-07 · v1.0 · 状态：待评审
+> 配套 PRD v3.1 · TDD v3.1 · 2026-12-07 · v1.0 · 状态：待评审
 
 ---
 
@@ -69,7 +69,7 @@
 
 | 编号 | 工作包 | 交付物 | 前置依赖 | 验收标准 | 复杂度 |
 |---|---|---|---|---|---|
-| W1 | 基线 | PRD v3.0（通过）+ TDD v3.0 | — | 文档齐备，决策锁定 | 已完成 |
+| W1 | 基线 | PRD v3.1（待评审）+ TDD v3.1 | — | 文档齐备，决策锁定 | 已完成 |
 | W2.1 | schema 定义 | `competition`/`sponsorship`/多天 `schedule.days[]` 字段定义 | W1 | 与 TDD §5.4 契约一致 | L |
 | W2.2 | esports 样例 | `examples/esports.json` | W2.1 | 通过 `validateInput` | M |
 | W2.3 | 兜底模板 | `templates/default_esports.json` | W2.1 | 字段齐全，可跑通全链路 | M |
