@@ -1,0 +1,195 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+.claude
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+
+# Firebase credentials (CRITICAL - never commit)
+*firebase-adminsdk*.json
+*service-account*.json
+
+# Backend (Python)
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+backend/venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+postgres-data/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+backend/requirements.txt
+
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/core/__pycache__/
+backend/app/middleware/__pycache__/
+backend/app/models/__pycache__/
+backend/app/routers/__pycache__/
+backend/app/schemas/__pycache__/
+backend/app/services/__pycache__/
+backend/app/team_formation/__pycache__/
+backend/app/utils/__pycache__/
+backend/alembic/__pycache__/
+backend/alembic/versions/__pycache__/
+backend/data
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.env.backend
+.env.frontend
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+backend/.env.*
+frontend/.env.*
+
+# Firebase credentials (CRITICAL)
+*firebase-adminsdk*.json
+*service-account*.json
+ekam-aaa95-firebase-adminsdk-*.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+postgres-data/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backend config compiled
+config.python-*.pyc
+database.python-*.pyc
+security.python-*.pyc
+
+# Alembic (keep structure, ignore cache)
+alembic/__pycache__/
+
+# Uploads & temp files
+uploads/
+temp/
+*.tmp
+*.bak
+
+# Certificates & reports
+*.pdf
+*.cert
+
+
+# Keep example files
+!.env.example
+!*.example.json
+
+
+backend/alembic/_archive_broken_versions
+Event_Pages_SS.zip
+demo
+
+
+frontend_new/package-lock.json
+
+ai_error.md
+ai_event_run.md
+ai_expect.md
+ai.md
+possible.md
+referee.csv
+error2.md
+errors.md
+theme.md
+deployment_plan.md
+script.md
+work.md
+ai_event.md
+correction.md
+demo.md
+judges.csv
+participants.csv
+
+
+ss

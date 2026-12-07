@@ -1,6 +1,4 @@
-# 第三方参考仓库（只读，不入本仓库；campus-event-planner 已纳入，见 TDD §8.1）
-EKAM_/
-dev-event-organizer-skills/
+# 第三方参考仓库已纳入本仓库（2026-12-07，团队同步开发需要）：EKAM_、dev-event-organizer-skills、campus-event-planner
 
 # 密钥与本地配置（extract.py 将来会用 LLM key，绝不能提交）
 .env
