@@ -1,0 +1,98 @@
+{
+  "name": "2026 王者荣耀城市高校联赛",
+  "type": "esports",
+  "organizer": "XX 市电子竞技协会",
+  "grade": "高校",
+  "date": "2026-12-20",
+  "venue": "市体育馆（主舞台）+ 各高校体育馆（海选/复赛）",
+  "participants": 320,
+  "durationDays": 3,
+  "background": "本地高校电竞氛围浓厚但缺少正规化的市级赛事平台，散落在各校的战队与选手缺乏同台竞技、被职业青训体系看见的机会。本赛事以王者荣耀为切入，通过「线上海选 + 校园复赛 + 线下总决赛」三级赛制，打造一个低门槛、可落地的城市高校电竞联赛品牌，同时为本地品牌方提供精准触达高校人群的线下场景。",
+  "objective": [
+    "覆盖全市高校，报名队伍不少于 64 队（参赛选手不少于 320 人）",
+    "线下总决赛到场观众不少于 800 人，赛事满意度不低于 85%",
+    "传播曝光量不低于 500 万，招商金额不低于总预算的 40%",
+    "全程零重大安全事故，无外挂/代打等竞技公平事件"
+  ],
+  "budgetCap": 800000,
+  "budgetItems": [
+    { "category": "场地", "name": "总决赛场馆租赁（市体育馆）", "qty": 1, "unit": "天", "unitPrice": 80000, "note": "含灯光音响基础，提前两周签约" },
+    { "category": "场地", "name": "舞台/大屏/音响/灯光制作", "qty": 1, "unit": "批", "unitPrice": 120000, "note": "决赛日搭建与彩排" },
+    { "category": "器材", "name": "比赛设备（手机/路由器/备用机）", "qty": 1, "unit": "批", "unitPrice": 60000, "note": "备用机留 10%" },
+    { "category": "奖品", "name": "冠军奖金", "qty": 1, "unit": "项", "unitPrice": 100000 },
+    { "category": "奖品", "name": "亚军奖金", "qty": 1, "unit": "项", "unitPrice": 50000 },
+    { "category": "奖品", "name": "季军奖金", "qty": 1, "unit": "项", "unitPrice": 30000 },
+    { "category": "奖品", "name": "奖杯与奖牌", "qty": 1, "unit": "批", "unitPrice": 15000 },
+    { "category": "人员", "name": "裁判/OB 团队", "qty": 1, "unit": "批", "unitPrice": 50000, "note": "海选至总决赛全程" },
+    { "category": "人员", "name": "解说与主持", "qty": 1, "unit": "批", "unitPrice": 30000, "note": "仅复赛与总决赛" },
+    { "category": "人员", "name": "直播与导播团队", "qty": 1, "unit": "批", "unitPrice": 40000, "note": "推流双路备份" },
+    { "category": "宣传", "name": "海报/物料/短视频制作", "qty": 1, "unit": "批", "unitPrice": 50000 },
+    { "category": "宣传", "name": "直播推流与平台推广", "qty": 1, "unit": "批", "unitPrice": 30000 },
+    { "category": "保险", "name": "选手与观众意外险", "qty": 500, "unit": "人", "unitPrice": 10, "note": "按人头投保，赛前完成" },
+    { "category": "其他", "name": "安保与秩序维护", "qty": 1, "unit": "批", "unitPrice": 40000, "note": "含人流管控与应急预案" },
+    { "category": "其他", "name": "餐饮与选手补给", "qty": 1, "unit": "批", "unitPrice": 20000 },
+    { "category": "其他", "name": "应急金（约 8%）", "qty": 1, "unit": "批", "unitPrice": 60000, "note": "覆盖突发设备/天气/改期" }
+  ],
+  "risks": [
+    { "title": "比赛设备故障导致场次中断", "category": "设备", "probability": 3, "impact": 4, "owner": "设备组" },
+    { "title": "现场网络波动或掉线影响对局", "category": "网络", "probability": 3, "impact": 4, "owner": "网络组" },
+    { "title": "选手代打/外挂等作弊行为", "category": "竞技公平", "probability": 2, "impact": 5, "owner": "裁判组" },
+    { "title": "极端天气影响总决赛到场", "category": "天气", "probability": 2, "impact": 3, "owner": "统筹组" },
+    { "title": "现场人流拥挤引发安全隐患", "category": "安全", "probability": 2, "impact": 4, "owner": "安保组" },
+    { "title": "直播推流故障或卡顿", "category": "直播", "probability": 3, "impact": 3, "owner": "直播组" }
+  ],
+  "schedule": {
+    "days": [
+      {
+        "date": "2026-12-18",
+        "start": "09:00",
+        "end": "21:00",
+        "slots": [
+          { "title": "签到与设备调试", "minutes": 60, "owner": "设备组", "output": "签到表、设备清单" },
+          { "title": "开幕式与规则宣讲", "minutes": 30, "owner": "主持", "output": "流程稿" },
+          { "title": "小组赛（8 组 × 单循环）", "minutes": 600, "owner": "裁判组", "output": "比分记录表" }
+        ]
+      },
+      {
+        "date": "2026-12-19",
+        "start": "10:00",
+        "end": "20:00",
+        "slots": [
+          { "title": "16 强淘汰赛（BO3）", "minutes": 240, "owner": "裁判组", "output": "晋级名单" },
+          { "title": "8 强与半决赛（BO3）", "minutes": 240, "owner": "裁判组", "output": "决赛对阵表" }
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "start": "14:00",
+        "end": "22:00",
+        "slots": [
+          { "title": "季军赛（BO3）", "minutes": 90, "owner": "裁判组", "output": "季军名单" },
+          { "title": "总决赛（BO5）", "minutes": 150, "owner": "裁判组", "output": "冠军名单" },
+          { "title": "颁奖仪式与闭幕", "minutes": 30, "owner": "统筹组", "output": "颁奖照片、获奖名单" }
+        ]
+      }
+    ]
+  },
+  "competition": {
+    "project": "王者荣耀",
+    "mode": "5v5 征召模式",
+    "format": "小组赛 + 单败淘汰",
+    "teams": 64,
+    "groups": 8,
+    "advancePerGroup": 2,
+    "totalAdvance": 16,
+    "bo": [1, 3, 5],
+    "matchDuration": "BO1 约 20 分钟，BO3 约 60 分钟，BO5 约 120 分钟",
+    "penalties": ["迟到判负", "代打取消资格", "外挂永久禁赛", "掉线重开规则"]
+  },
+  "sponsorship": {
+    "summary": "本赛事面向本地高校电竞人群，提供冠名、联合赞助、物料赞助三档权益，按「曝光量级 × 权益稀缺性」定价。冠名赞助锚定总预算 25%–35%，可获得赛事冠名、主视觉 LOGO 露出、现场展位与决赛日口播等独家权益；联合赞助与物料赞助则以现场露出、宣传物料与实物赞助为主。",
+    "targetClients": ["电竞外设品牌", "能量饮料", "本地网吧/电竞馆", "直播平台"],
+    "tiers": [
+      { "name": "冠名赞助", "price": 200000, "rights": ["赛事冠名", "LOGO 主视觉", "现场展位", "决赛日口播"] },
+      { "name": "联合赞助", "price": 80000, "rights": ["现场露出", "宣传物料", "嘉宾席位"] },
+      { "name": "物料赞助", "price": 0, "rights": ["实物赞助", "物料露出"] }
+    ]
+  }
+}

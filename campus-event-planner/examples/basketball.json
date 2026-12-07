@@ -1,0 +1,56 @@
+{
+  "name": "计算机学院 2026 级篮球迎新杯",
+  "type": "sports",
+  "organizer": "计算机学院学生会",
+  "grade": "2026 级",
+  "date": "2026-11-20",
+  "venue": "东区篮球场（1、2 号场）",
+  "participants": 96,
+  "durationDays": 2,
+  "background": "新生入学两个月，班级之间缺少横向交流，往年迎新活动以线上为主，参与感弱。学院希望通过一场低门槛的集体竞技活动，让 2026 级 8 个班在球场上有一次正面交流，同时为院篮球队选拔储备队员。",
+  "objective": [
+    "覆盖 2026 级全部 8 个班级，参赛人数不少于 90 人",
+    "完成院篮球队初选，形成 15 人集训名单",
+    "活动满意度（赛后问卷）不低于 85%",
+    "全程零安全事故"
+  ],
+  "budgetCap": 12000,
+  "budgetItems": [
+    { "category": "场地", "name": "篮球场使用费（含灯光）", "qty": 2, "unit": "天", "unitPrice": 600, "note": "校内价，需提前两周报备" },
+    { "category": "器材", "name": "比赛用球", "qty": 4, "unit": "个", "unitPrice": 180 },
+    { "category": "器材", "name": "记分牌与计时器", "qty": 2, "unit": "套", "unitPrice": 260 },
+    { "category": "器材", "name": "队服（8 队 × 10 件）", "qty": 80, "unit": "件", "unitPrice": 45 },
+    { "category": "器材", "name": "哨子与裁判用具", "qty": 1, "unit": "批", "unitPrice": 120 },
+    { "category": "奖品", "name": "冠军奖杯", "qty": 1, "unit": "座", "unitPrice": 320 },
+    { "category": "奖品", "name": "奖牌（前三名）", "qty": 36, "unit": "枚", "unitPrice": 12 },
+    { "category": "奖品", "name": "参与纪念品（钥匙扣）", "qty": 96, "unit": "个", "unitPrice": 6 },
+    { "category": "宣传", "name": "海报与横幅制作", "qty": 1, "unit": "批", "unitPrice": 480 },
+    { "category": "宣传", "name": "摄影与视频剪辑", "qty": 1, "unit": "天", "unitPrice": 350, "note": "仅决赛日跟拍，小组赛由宣传组手机记录" },
+    { "category": "人员", "name": "裁判（每场 2 人 × 12 场）", "qty": 24, "unit": "人次", "unitPrice": 60 },
+    { "category": "人员", "name": "志愿者餐补", "qty": 20, "unit": "人次", "unitPrice": 25 },
+    { "category": "保险", "name": "参与者意外险", "qty": 96, "unit": "人", "unitPrice": 8, "note": "按人头投保，赛前一天完成" }
+  ],
+  "risks": [
+    { "title": "比赛日降雨导致场地湿滑无法使用", "probability": 3, "impact": 4, "owner": "统筹组" },
+    { "title": "球员在对抗中受伤（扭伤、碰撞）", "probability": 4, "impact": 3, "owner": "后勤组" },
+    { "title": "报名人数不足，出现班级弃赛", "probability": 2, "impact": 3, "owner": "宣传组" },
+    { "title": "奖品采购超支或发票不全影响报销", "probability": 3, "impact": 2, "owner": "财务组" },
+    { "title": "裁判临时缺员导致赛程延误", "probability": 3, "impact": 2, "owner": "竞赛组" },
+    { "title": "现场拍照对外发布引发肖像权争议", "probability": 1, "impact": 3, "owner": "宣传组" }
+  ],
+  "schedule": {
+    "date": "2026-11-20",
+    "start": "08:30",
+    "end": "18:00",
+    "slots": [
+      { "title": "签到与热身", "minutes": 30, "owner": "后勤组", "output": "签到表" },
+      { "title": "开幕式与规则宣讲", "minutes": 30, "owner": "主持人", "output": "流程稿" },
+      { "title": "小组赛第一轮（4 场）", "minutes": 90, "owner": "竞赛组", "output": "比分记录表" },
+      { "title": "小组赛第二轮（4 场）", "minutes": 90, "owner": "竞赛组", "output": "比分记录表" },
+      { "title": "半决赛（2 场）", "minutes": 60, "owner": "竞赛组", "output": "比分记录表" },
+      { "title": "三分球挑战赛（趣味环节）", "minutes": 30, "owner": "宣传组", "output": "现场照片与视频" },
+      { "title": "决赛与颁奖", "minutes": 60, "owner": "统筹组", "output": "颁奖照片、获奖名单" },
+      { "title": "场地清理与物资回收", "minutes": 30, "owner": "后勤组", "output": "物资清点表" }
+    ]
+  }
+}

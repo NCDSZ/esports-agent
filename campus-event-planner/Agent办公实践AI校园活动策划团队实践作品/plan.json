@@ -1,0 +1,853 @@
+{
+  "input": {
+    "name": "计算机学院 2026 级篮球迎新杯",
+    "type": "sports",
+    "organizer": "计算机学院学生会",
+    "grade": "2026 级",
+    "date": "2026-11-20",
+    "venue": "东区篮球场（1、2 号场）",
+    "participants": 96,
+    "durationDays": 2,
+    "background": "新生入学两个月，班级之间缺少横向交流，往年迎新活动以线上为主，参与感弱。学院希望通过一场低门槛的集体竞技活动，让 2026 级 8 个班在球场上有一次正面交流，同时为院篮球队选拔储备队员。",
+    "objective": [
+      "覆盖 2026 级全部 8 个班级，参赛人数不少于 90 人",
+      "完成院篮球队初选，形成 15 人集训名单",
+      "活动满意度（赛后问卷）不低于 85%",
+      "全程零安全事故"
+    ],
+    "budgetCap": 12000,
+    "budgetItems": [
+      {
+        "category": "场地",
+        "name": "篮球场使用费（含灯光）",
+        "qty": 2,
+        "unit": "天",
+        "unitPrice": 600,
+        "note": "校内价，需提前两周报备"
+      },
+      {
+        "category": "器材",
+        "name": "比赛用球",
+        "qty": 4,
+        "unit": "个",
+        "unitPrice": 180
+      },
+      {
+        "category": "器材",
+        "name": "记分牌与计时器",
+        "qty": 2,
+        "unit": "套",
+        "unitPrice": 260
+      },
+      {
+        "category": "器材",
+        "name": "队服（8 队 × 10 件）",
+        "qty": 80,
+        "unit": "件",
+        "unitPrice": 45
+      },
+      {
+        "category": "器材",
+        "name": "哨子与裁判用具",
+        "qty": 1,
+        "unit": "批",
+        "unitPrice": 120
+      },
+      {
+        "category": "奖品",
+        "name": "冠军奖杯",
+        "qty": 1,
+        "unit": "座",
+        "unitPrice": 320
+      },
+      {
+        "category": "奖品",
+        "name": "奖牌（前三名）",
+        "qty": 36,
+        "unit": "枚",
+        "unitPrice": 12
+      },
+      {
+        "category": "奖品",
+        "name": "参与纪念品（钥匙扣）",
+        "qty": 96,
+        "unit": "个",
+        "unitPrice": 6
+      },
+      {
+        "category": "宣传",
+        "name": "海报与横幅制作",
+        "qty": 1,
+        "unit": "批",
+        "unitPrice": 480
+      },
+      {
+        "category": "宣传",
+        "name": "摄影与视频剪辑",
+        "qty": 1,
+        "unit": "天",
+        "unitPrice": 350,
+        "note": "仅决赛日跟拍，小组赛由宣传组手机记录"
+      },
+      {
+        "category": "人员",
+        "name": "裁判（每场 2 人 × 12 场）",
+        "qty": 24,
+        "unit": "人次",
+        "unitPrice": 60
+      },
+      {
+        "category": "人员",
+        "name": "志愿者餐补",
+        "qty": 20,
+        "unit": "人次",
+        "unitPrice": 25
+      },
+      {
+        "category": "保险",
+        "name": "参与者意外险",
+        "qty": 96,
+        "unit": "人",
+        "unitPrice": 8,
+        "note": "按人头投保，赛前一天完成"
+      }
+    ],
+    "risks": [
+      {
+        "title": "比赛日降雨导致场地湿滑无法使用",
+        "probability": 3,
+        "impact": 4,
+        "owner": "统筹组"
+      },
+      {
+        "title": "球员在对抗中受伤（扭伤、碰撞）",
+        "probability": 4,
+        "impact": 3,
+        "owner": "后勤组"
+      },
+      {
+        "title": "报名人数不足，出现班级弃赛",
+        "probability": 2,
+        "impact": 3,
+        "owner": "宣传组"
+      },
+      {
+        "title": "奖品采购超支或发票不全影响报销",
+        "probability": 3,
+        "impact": 2,
+        "owner": "财务组"
+      },
+      {
+        "title": "裁判临时缺员导致赛程延误",
+        "probability": 3,
+        "impact": 2,
+        "owner": "竞赛组"
+      },
+      {
+        "title": "现场拍照对外发布引发肖像权争议",
+        "probability": 1,
+        "impact": 3,
+        "owner": "宣传组"
+      }
+    ],
+    "schedule": {
+      "date": "2026-11-20",
+      "start": "08:30",
+      "end": "18:00",
+      "slots": [
+        {
+          "title": "签到与热身",
+          "minutes": 30,
+          "owner": "后勤组",
+          "output": "签到表"
+        },
+        {
+          "title": "开幕式与规则宣讲",
+          "minutes": 30,
+          "owner": "主持人",
+          "output": "流程稿"
+        },
+        {
+          "title": "小组赛第一轮（4 场）",
+          "minutes": 90,
+          "owner": "竞赛组",
+          "output": "比分记录表"
+        },
+        {
+          "title": "小组赛第二轮（4 场）",
+          "minutes": 90,
+          "owner": "竞赛组",
+          "output": "比分记录表"
+        },
+        {
+          "title": "半决赛（2 场）",
+          "minutes": 60,
+          "owner": "竞赛组",
+          "output": "比分记录表"
+        },
+        {
+          "title": "三分球挑战赛（趣味环节）",
+          "minutes": 30,
+          "owner": "宣传组",
+          "output": "现场照片与视频"
+        },
+        {
+          "title": "决赛与颁奖",
+          "minutes": 60,
+          "owner": "统筹组",
+          "output": "颁奖照片、获奖名单"
+        },
+        {
+          "title": "场地清理与物资回收",
+          "minutes": 30,
+          "owner": "后勤组",
+          "output": "物资清点表"
+        }
+      ]
+    }
+  },
+  "plan": {
+    "meta": {
+      "name": "计算机学院 2026 级篮球迎新杯",
+      "type": "sports",
+      "typeLabel": "体育竞技",
+      "organizer": "计算机学院学生会",
+      "grade": "2026 级",
+      "date": "2026-11-20",
+      "venue": "东区篮球场（1、2 号场）",
+      "participants": 96,
+      "durationDays": 2,
+      "generatedAt": "2026-11-04T17:38:46.384Z"
+    },
+    "overview": {
+      "background": "新生入学两个月，班级之间缺少横向交流，往年迎新活动以线上为主，参与感弱。学院希望通过一场低门槛的集体竞技活动，让 2026 级 8 个班在球场上有一次正面交流，同时为院篮球队选拔储备队员。",
+      "objective": [
+        "覆盖 2026 级全部 8 个班级，参赛人数不少于 90 人",
+        "完成院篮球队初选，形成 15 人集训名单",
+        "活动满意度（赛后问卷）不低于 85%",
+        "全程零安全事故"
+      ],
+      "keyNumbers": [
+        {
+          "label": "预计参与人数",
+          "value": "96 人"
+        },
+        {
+          "label": "预算总额",
+          "value": "¥11687.56"
+        },
+        {
+          "label": "人均成本",
+          "value": "¥121.75"
+        },
+        {
+          "label": "风险项",
+          "value": "6 条（高 0）"
+        }
+      ]
+    },
+    "schedule": {
+      "date": "2026-11-20",
+      "window": {
+        "start": "08:30",
+        "end": "18:00",
+        "capacityMinutes": 570
+      },
+      "usedMinutes": 420,
+      "utilization": 74,
+      "rows": [
+        {
+          "kind": "item",
+          "title": "签到与热身",
+          "start": "08:30",
+          "end": "09:00",
+          "minutes": 30,
+          "owner": "后勤组",
+          "output": "签到表"
+        },
+        {
+          "kind": "item",
+          "title": "开幕式与规则宣讲",
+          "start": "09:00",
+          "end": "09:30",
+          "minutes": 30,
+          "owner": "主持人",
+          "output": "流程稿"
+        },
+        {
+          "kind": "item",
+          "title": "小组赛第一轮（4 场）",
+          "start": "09:30",
+          "end": "11:00",
+          "minutes": 90,
+          "owner": "竞赛组",
+          "output": "比分记录表"
+        },
+        {
+          "kind": "item",
+          "title": "小组赛第二轮（4 场）",
+          "start": "11:00",
+          "end": "12:00",
+          "minutes": 60,
+          "owner": "竞赛组",
+          "output": "比分记录表"
+        },
+        {
+          "kind": "break",
+          "title": "午休",
+          "start": "12:00",
+          "end": "13:30",
+          "minutes": 90,
+          "owner": "—",
+          "output": "—"
+        },
+        {
+          "kind": "item",
+          "title": "小组赛第二轮（4 场）（续）",
+          "start": "13:30",
+          "end": "14:00",
+          "minutes": 30,
+          "owner": "竞赛组",
+          "output": "比分记录表"
+        },
+        {
+          "kind": "item",
+          "title": "半决赛（2 场）",
+          "start": "14:00",
+          "end": "15:00",
+          "minutes": 60,
+          "owner": "竞赛组",
+          "output": "比分记录表"
+        },
+        {
+          "kind": "item",
+          "title": "三分球挑战赛（趣味环节）",
+          "start": "15:00",
+          "end": "15:30",
+          "minutes": 30,
+          "owner": "宣传组",
+          "output": "现场照片与视频"
+        },
+        {
+          "kind": "item",
+          "title": "决赛与颁奖",
+          "start": "15:30",
+          "end": "16:30",
+          "minutes": 60,
+          "owner": "统筹组",
+          "output": "颁奖照片、获奖名单"
+        },
+        {
+          "kind": "item",
+          "title": "场地清理与物资回收",
+          "start": "16:30",
+          "end": "17:00",
+          "minutes": 30,
+          "owner": "后勤组",
+          "output": "物资清点表"
+        }
+      ],
+      "warnings": []
+    },
+    "budget": {
+      "rows": [
+        {
+          "index": 1,
+          "category": "场地",
+          "name": "篮球场使用费（含灯光）",
+          "qty": 2,
+          "unit": "天",
+          "unitPrice": 600,
+          "amount": 1200,
+          "note": "校内价，需提前两周报备"
+        },
+        {
+          "index": 2,
+          "category": "器材",
+          "name": "比赛用球",
+          "qty": 4,
+          "unit": "个",
+          "unitPrice": 180,
+          "amount": 720,
+          "note": ""
+        },
+        {
+          "index": 3,
+          "category": "器材",
+          "name": "记分牌与计时器",
+          "qty": 2,
+          "unit": "套",
+          "unitPrice": 260,
+          "amount": 520,
+          "note": ""
+        },
+        {
+          "index": 4,
+          "category": "器材",
+          "name": "队服（8 队 × 10 件）",
+          "qty": 80,
+          "unit": "件",
+          "unitPrice": 45,
+          "amount": 3600,
+          "note": ""
+        },
+        {
+          "index": 5,
+          "category": "器材",
+          "name": "哨子与裁判用具",
+          "qty": 1,
+          "unit": "批",
+          "unitPrice": 120,
+          "amount": 120,
+          "note": ""
+        },
+        {
+          "index": 6,
+          "category": "奖品",
+          "name": "冠军奖杯",
+          "qty": 1,
+          "unit": "座",
+          "unitPrice": 320,
+          "amount": 320,
+          "note": ""
+        },
+        {
+          "index": 7,
+          "category": "奖品",
+          "name": "奖牌（前三名）",
+          "qty": 36,
+          "unit": "枚",
+          "unitPrice": 12,
+          "amount": 432,
+          "note": ""
+        },
+        {
+          "index": 8,
+          "category": "奖品",
+          "name": "参与纪念品（钥匙扣）",
+          "qty": 96,
+          "unit": "个",
+          "unitPrice": 6,
+          "amount": 576,
+          "note": ""
+        },
+        {
+          "index": 9,
+          "category": "宣传",
+          "name": "海报与横幅制作",
+          "qty": 1,
+          "unit": "批",
+          "unitPrice": 480,
+          "amount": 480,
+          "note": ""
+        },
+        {
+          "index": 10,
+          "category": "宣传",
+          "name": "摄影与视频剪辑",
+          "qty": 1,
+          "unit": "天",
+          "unitPrice": 350,
+          "amount": 350,
+          "note": "仅决赛日跟拍，小组赛由宣传组手机记录"
+        },
+        {
+          "index": 11,
+          "category": "人员",
+          "name": "裁判（每场 2 人 × 12 场）",
+          "qty": 24,
+          "unit": "人次",
+          "unitPrice": 60,
+          "amount": 1440,
+          "note": ""
+        },
+        {
+          "index": 12,
+          "category": "人员",
+          "name": "志愿者餐补",
+          "qty": 20,
+          "unit": "人次",
+          "unitPrice": 25,
+          "amount": 500,
+          "note": ""
+        },
+        {
+          "index": 13,
+          "category": "保险",
+          "name": "参与者意外险",
+          "qty": 96,
+          "unit": "人",
+          "unitPrice": 8,
+          "amount": 768,
+          "note": "按人头投保，赛前一天完成"
+        }
+      ],
+      "byCategory": [
+        {
+          "category": "场地",
+          "amount": 1200,
+          "ratio": 10.9
+        },
+        {
+          "category": "器材",
+          "amount": 4960,
+          "ratio": 45
+        },
+        {
+          "category": "奖品",
+          "amount": 1328,
+          "ratio": 12
+        },
+        {
+          "category": "宣传",
+          "amount": 830,
+          "ratio": 7.5
+        },
+        {
+          "category": "人员",
+          "amount": 1940,
+          "ratio": 17.6
+        },
+        {
+          "category": "保险",
+          "amount": 768,
+          "ratio": 7
+        }
+      ],
+      "subtotal": 11026,
+      "contingencyRate": 0.06,
+      "contingency": 661.56,
+      "total": 11687.56,
+      "warnings": [
+        "「器材」占比 45%，超过 35% 的经验上限，建议压缩或分期采购"
+      ]
+    },
+    "risk": {
+      "rows": [
+        {
+          "index": 1,
+          "title": "比赛日降雨导致场地湿滑无法使用",
+          "category": "天气",
+          "probability": 3,
+          "impact": 4,
+          "score": 12,
+          "level": "medium",
+          "levelLabel": "中",
+          "owner": "统筹组",
+          "mitigations": [
+            "提前 3 天开始盯天气预报，遇雨启用室内备选场地",
+            "准备一次性雨衣与防滑垫"
+          ]
+        },
+        {
+          "index": 2,
+          "title": "球员在对抗中受伤（扭伤、碰撞）",
+          "category": "安全",
+          "probability": 4,
+          "impact": 3,
+          "score": 12,
+          "level": "medium",
+          "levelLabel": "中",
+          "owner": "后勤组",
+          "mitigations": [
+            "安排 2 名持证急救员现场待命，配备急救箱",
+            "赛前检查场地地面与器材，消除绊倒与碰撞隐患"
+          ]
+        },
+        {
+          "index": 3,
+          "title": "报名人数不足，出现班级弃赛",
+          "category": "宣传",
+          "probability": 2,
+          "impact": 3,
+          "score": 6,
+          "level": "low",
+          "levelLabel": "低",
+          "owner": "宣传组",
+          "mitigations": [
+            "主视觉与文案提前一周定稿，留出修改余量",
+            "海报张贴位置提前报备，避免被清理"
+          ]
+        },
+        {
+          "index": 4,
+          "title": "奖品采购超支或发票不全影响报销",
+          "category": "财务",
+          "probability": 3,
+          "impact": 2,
+          "score": 6,
+          "level": "low",
+          "levelLabel": "低",
+          "owner": "财务组",
+          "mitigations": [
+            "所有支出走对公转账或电子凭证，禁止个人垫付报销",
+            "奖品采购走学校指定平台，保留比价记录"
+          ]
+        },
+        {
+          "index": 5,
+          "title": "裁判临时缺员导致赛程延误",
+          "category": "人员",
+          "probability": 3,
+          "impact": 2,
+          "score": 6,
+          "level": "low",
+          "levelLabel": "低",
+          "owner": "竞赛组",
+          "mitigations": [
+            "建立签到与替补名单，缺员 10 分钟内补位",
+            "裁判与志愿者赛前统一培训并明确分工表"
+          ]
+        },
+        {
+          "index": 6,
+          "title": "现场拍照对外发布引发肖像权争议",
+          "category": "舆情",
+          "probability": 1,
+          "impact": 3,
+          "score": 3,
+          "level": "low",
+          "levelLabel": "低",
+          "owner": "宣传组",
+          "mitigations": [
+            "设置活动答疑群，统一口径回复",
+            "涉及拍照与对外发布需签署肖像使用同意"
+          ]
+        }
+      ],
+      "summary": {
+        "total": 6,
+        "high": 0,
+        "medium": 2,
+        "low": 4
+      },
+      "warnings": []
+    },
+    "promo": {
+      "type": "sports",
+      "typeLabel": "体育竞技",
+      "headline": "计算机学院 2026 级篮球迎新杯｜2026 级，球场见",
+      "subhead": "11 月 20 日开赛 · 东区篮球场（1、2 号场） · 96人同场竞技",
+      "hooks": [
+        "一场球赛，认识半个学院",
+        "哨声响起之前，胜负都还悬着",
+        "赛后握手的那一下，比奖杯值钱"
+      ],
+      "cta": "扫码进群报名，11 月 17 日截止",
+      "hashtags": [
+        "#校园篮球",
+        "#迎新杯",
+        "#青春不打烊"
+      ],
+      "urgency": "",
+      "footer": "计算机学院学生会 · 11 月 20 日",
+      "channels": [
+        {
+          "channel": "公众号推文",
+          "format": "长图文 900×383",
+          "publishAt": "活动前 7 天"
+        },
+        {
+          "channel": "班级群转发",
+          "format": "单图文 + 报名二维码",
+          "publishAt": "活动前 5 天"
+        },
+        {
+          "channel": "线下海报",
+          "format": "A2 竖版 420×594mm",
+          "publishAt": "活动前 3 天"
+        }
+      ]
+    },
+    "checklist": [
+      {
+        "offset": -14,
+        "title": "场地确认与报备",
+        "owner": "统筹",
+        "output": "场地使用许可",
+        "date": "2026-11-06",
+        "label": "T-14"
+      },
+      {
+        "offset": -12,
+        "title": "预算报批",
+        "owner": "财务",
+        "output": "审批通过的预算表",
+        "date": "2026-11-08",
+        "label": "T-12"
+      },
+      {
+        "offset": -10,
+        "title": "赞助与奖品采购下单",
+        "owner": "财务",
+        "output": "采购订单",
+        "date": "2026-11-10",
+        "label": "T-10"
+      },
+      {
+        "offset": -7,
+        "title": "宣传首推（公众号长图）",
+        "owner": "宣传",
+        "output": "推文链接",
+        "date": "2026-11-13",
+        "label": "T-7"
+      },
+      {
+        "offset": -5,
+        "title": "班级群转发 + 海报张贴",
+        "owner": "宣传",
+        "output": "张贴照片",
+        "date": "2026-11-15",
+        "label": "T-5"
+      },
+      {
+        "offset": -3,
+        "title": "报名截止与名单确认",
+        "owner": "统筹",
+        "output": "参赛/参与名单",
+        "date": "2026-11-17",
+        "label": "T-3"
+      },
+      {
+        "offset": -2,
+        "title": "物料验收与器材调试",
+        "owner": "后勤",
+        "output": "物料清点表",
+        "date": "2026-11-18",
+        "label": "T-2"
+      },
+      {
+        "offset": -1,
+        "title": "现场彩排与分工确认",
+        "owner": "统筹",
+        "output": "彩排记录",
+        "date": "2026-11-19",
+        "label": "T-1"
+      },
+      {
+        "offset": 0,
+        "title": "活动执行",
+        "owner": "全体",
+        "output": "现场签到表",
+        "date": "2026-11-20",
+        "label": "T0"
+      },
+      {
+        "offset": 1,
+        "title": "复盘会与费用结算",
+        "owner": "统筹",
+        "output": "复盘纪要与决算表",
+        "date": "2026-11-21",
+        "label": "T+1"
+      }
+    ],
+    "warnings": [
+      "「器材」占比 45%，超过 35% 的经验上限，建议压缩或分期采购"
+    ]
+  },
+  "log": [
+    {
+      "seq": 1,
+      "agent": "Leader",
+      "role": "统筹",
+      "task": "拆解活动需求，形成下发各 Agent 的任务单",
+      "dependsOn": [],
+      "status": "ok",
+      "ms": 0.1,
+      "artifacts": [],
+      "warnings": [],
+      "error": "",
+      "note": "下发 5 个任务"
+    },
+    {
+      "seq": 2,
+      "agent": "Budget",
+      "role": "预算",
+      "task": "按明细测算预算、计提应急金、校验上限",
+      "dependsOn": [
+        "Leader"
+      ],
+      "status": "ok",
+      "ms": 2,
+      "artifacts": [
+        "预算明细表"
+      ],
+      "warnings": [
+        "「器材」占比 45%，超过 35% 的经验上限，建议压缩或分期采购"
+      ],
+      "error": ""
+    },
+    {
+      "seq": 2,
+      "agent": "Risk",
+      "role": "风控",
+      "task": "5×5 矩阵评估风险并匹配缓释措施",
+      "dependsOn": [
+        "Leader"
+      ],
+      "status": "ok",
+      "ms": 1.7,
+      "artifacts": [
+        "风险清单",
+        "风险矩阵"
+      ],
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "seq": 2,
+      "agent": "Promo",
+      "role": "文案",
+      "task": "生成宣传主视觉文案与渠道排期",
+      "dependsOn": [
+        "Leader"
+      ],
+      "status": "ok",
+      "ms": 1.5,
+      "artifacts": [
+        "宣传文案",
+        "渠道排期"
+      ],
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "seq": 2,
+      "agent": "OpsLog",
+      "role": "流程",
+      "task": "编排当日日程，自动避让午休",
+      "dependsOn": [
+        "Leader"
+      ],
+      "status": "ok",
+      "ms": 0.3,
+      "artifacts": [
+        "当日日程表"
+      ],
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "seq": 6,
+      "agent": "Leader",
+      "role": "统筹",
+      "task": "汇总四个 Agent 产出，生成策划方案与 HTML",
+      "dependsOn": [
+        "Budget",
+        "Risk",
+        "Promo",
+        "OpsLog"
+      ],
+      "status": "ok",
+      "ms": 2.1,
+      "artifacts": [
+        "plan.html"
+      ],
+      "warnings": [
+        "「器材」占比 45%，超过 35% 的经验上限，建议压缩或分期采购"
+      ],
+      "error": "",
+      "note": "HTML 单文件，可直接打印"
+    }
+  ]
+}

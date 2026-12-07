@@ -1,0 +1,160 @@
+{
+  "generatedAt": "2026-11-04T17:38:48.010Z",
+  "input": "D:\\ict-work\\projects\\campus-event-planner\\examples\\basketball.json",
+  "log": [
+    {
+      "seq": 1,
+      "agent": "Leader",
+      "role": "统筹",
+      "task": "拆解活动需求，形成下发各 Agent 的任务单",
+      "dependsOn": [],
+      "status": "ok",
+      "ms": 0.1,
+      "artifacts": [],
+      "warnings": [],
+      "error": "",
+      "note": "下发 5 个任务"
+    },
+    {
+      "seq": 2,
+      "agent": "Budget",
+      "role": "预算",
+      "task": "按明细测算预算、计提应急金、校验上限",
+      "dependsOn": [
+        "Leader"
+      ],
+      "status": "ok",
+      "ms": 2,
+      "artifacts": [
+        "预算明细表"
+      ],
+      "warnings": [
+        "「器材」占比 45%，超过 35% 的经验上限，建议压缩或分期采购"
+      ],
+      "error": ""
+    },
+    {
+      "seq": 2,
+      "agent": "Risk",
+      "role": "风控",
+      "task": "5×5 矩阵评估风险并匹配缓释措施",
+      "dependsOn": [
+        "Leader"
+      ],
+      "status": "ok",
+      "ms": 1.7,
+      "artifacts": [
+        "风险清单",
+        "风险矩阵"
+      ],
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "seq": 2,
+      "agent": "Promo",
+      "role": "文案",
+      "task": "生成宣传主视觉文案与渠道排期",
+      "dependsOn": [
+        "Leader"
+      ],
+      "status": "ok",
+      "ms": 1.5,
+      "artifacts": [
+        "宣传文案",
+        "渠道排期"
+      ],
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "seq": 2,
+      "agent": "OpsLog",
+      "role": "流程",
+      "task": "编排当日日程，自动避让午休",
+      "dependsOn": [
+        "Leader"
+      ],
+      "status": "ok",
+      "ms": 0.3,
+      "artifacts": [
+        "当日日程表"
+      ],
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "seq": 6,
+      "agent": "Leader",
+      "role": "统筹",
+      "task": "汇总四个 Agent 产出，生成策划方案与 HTML",
+      "dependsOn": [
+        "Budget",
+        "Risk",
+        "Promo",
+        "OpsLog"
+      ],
+      "status": "ok",
+      "ms": 2.1,
+      "artifacts": [
+        "plan.html"
+      ],
+      "warnings": [
+        "「器材」占比 45%，超过 35% 的经验上限，建议压缩或分期采购"
+      ],
+      "error": "",
+      "note": "HTML 单文件，可直接打印"
+    },
+    {
+      "seq": 7,
+      "agent": "Exporter",
+      "role": "导出",
+      "task": "导出 预算表.xlsx",
+      "dependsOn": [
+        "Budget"
+      ],
+      "status": "ok",
+      "ms": 580.1,
+      "artifacts": [
+        "预算表.xlsx"
+      ],
+      "warnings": [],
+      "error": "",
+      "note": "saved D:\\ict-work\\projects\\campus-event-planner\\Agent办公实践AI校园活动策划团队实践作品\\预算表.xlsx (13 项, 合计 11687.56)"
+    },
+    {
+      "seq": 8,
+      "agent": "Exporter",
+      "role": "导出",
+      "task": "导出 风险预案.xlsx",
+      "dependsOn": [
+        "Risk"
+      ],
+      "status": "ok",
+      "ms": 553.5,
+      "artifacts": [
+        "风险预案.xlsx"
+      ],
+      "warnings": [],
+      "error": "",
+      "note": "saved D:\\ict-work\\projects\\campus-event-planner\\Agent办公实践AI校园活动策划团队实践作品\\风险预案.xlsx (6 条, 高 0 中 2 低 4)"
+    },
+    {
+      "seq": 9,
+      "agent": "Exporter",
+      "role": "导出",
+      "task": "导出 宣传方案.pptx",
+      "dependsOn": [
+        "Promo"
+      ],
+      "status": "ok",
+      "ms": 489,
+      "artifacts": [
+        "宣传方案.pptx"
+      ],
+      "warnings": [],
+      "error": "",
+      "note": "saved D:\\ict-work\\projects\\campus-event-planner\\Agent办公实践AI校园活动策划团队实践作品\\宣传方案.pptx (9 slides)"
+    }
+  ]
+}

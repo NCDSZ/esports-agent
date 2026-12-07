@@ -1,0 +1,23 @@
+{
+  "name": "campus-event-planner",
+  "version": "1.0.0",
+  "description": "AI 校园活动策划团队：Leader + 5 个专业 Agent 协作产出 HTML 方案、预算 Excel、风险 Excel、宣传 PPTX",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "plan": "node scripts/run-planner.mjs --input examples/basketball.json",
+    "plan:fast": "node scripts/run-planner.mjs --input examples/basketball.json --skip-excel --skip-pptx",
+    "test": "node --test"
+  },
+  "keywords": [
+    "multi-agent",
+    "agent-team",
+    "campus-event",
+    "skill",
+    "openpyxl",
+    "python-pptx"
+  ]
+}

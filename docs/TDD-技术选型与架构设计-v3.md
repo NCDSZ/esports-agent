@@ -1,6 +1,6 @@
 # 技术设计文档（TDD）· 电竞赛事资料产出智能体
 
-> 配套 PRD v3.0 · 2026-12-04 · v3.0 · 状态：通过
+> 配套 PRD v3.0 · 2026-12-07 · v3.1 · 状态：待评审
 
 ---
 
@@ -11,6 +11,7 @@
 | v1.0 | 首版：技术选型 + 架构设计（国外 provider、价格优先、"零改动复用"假设） |
 | v2.0 | 模型选型前置为第一决策（能力适配 > 国内稳定 > 价格）；新增多模型/温度分层、评测方案 |
 | v3.0 | **自检修正 + 决策拍板**：读完 4 引擎纠正"零改动"→"5 代码 + 2 内容"；三个决策 P1/P2/P3 锁定；模型刷新至 2026-12 并新增「禁用思考」硬性要求 |
+| v3.1 | 新增「八 团队协作与版本管理」：单一仓库 + GitHub Flow 分支工作流 + 文件所有权分工（5 人并行开发） |
 
 ---
 
@@ -147,6 +148,7 @@ Python 新增:          openai、openpyxl、python-pptx
 | D4 | 赛制 = LLM 写 + 纯函数校验 | 纯 LLM 写；纯模板 | 算术是 LLM 最易错点，必须代码兜底 |
 | D5 | 招商 = skill 知识 + LLM 填充 | 全自动生成；人工写 | 领域知识（skill）+ 定制化（LLM）互补 |
 | D6 | P1/P2/P3（见 §六） | 各对应备选 | 见 §六 |
+| D7 | 单一共享仓库 + GitHub Flow（分支 + PR） | 多仓库；submodule；直接提交 main | 5 人并行开发需共享代码；分支保证 main 稳定；单一仓库最简单 |
 
 ---
 
@@ -445,6 +447,51 @@ buildMultiDaySchedule({ days: [{date,start,end,slots}] })
 | 多天赛程改 schedule.mjs 破坏旧测试 | 中 | 新增 `buildMultiDaySchedule`，单日 `buildSchedule` 零改，向后兼容 |
 | `validateInput` 加 `esports` 枚举破坏旧测试 | 低 | 枚举用 `includes` 扩展，旧值仍通，105 条回归兜底 |
 | 国内 provider 偶发限流/超时 | 低 | 多 provider 降级 + 重试退避 + 确定性兜底，永不 0 份 |
+
+---
+
+## 八、团队协作与版本管理（5 人并行开发）
+
+> v3.1 新增：补齐「5 人如何并行开发、代码放哪、怎么同步」——此前 TDD 只定义"改哪些文件"。
+
+### 8.1 仓库结构（单一仓库）
+
+- 一个仓库 `NCDSZ/esports-agent` 装全部：`docs/`（文档）+ `campus-event-planner/`（引擎代码）+ `scripts/` + `outputs/`。
+- 5 人 clone 同一仓库，各改自己的文件（见 8.2），push 上去互相同步。
+- `campus-event-planner/` 已从 `.gitignore` 移除并纳入本仓库；其内层第三方 `.git` 已删除。
+
+### 8.2 分工与文件所有权（对齐 WBS）
+
+| 角色 | 负责人 | 负责文件（只改自己的，避免冲突） |
+|---|---|---|
+| A 引擎架构 | — | `lib/plan.mjs`、`lib/format.mjs`、`lib/schedule.mjs`、`scripts/run-planner.mjs` |
+| B 领域适配 | — | `lib/promo.mjs`、`lib/budget.mjs`、`lib/risk.mjs` |
+| C LLM 抽取 | — | `extract.py` |
+| D 知识库 | — | `knowledge/*.md`、`examples/esports.json`、`templates/` |
+| E 测试集成 | — | `test/*.test.mjs`、`run.sh`、`eval/` |
+
+### 8.3 Git 工作流（GitHub Flow：不直接提交 main）
+
+1. `git pull` —— 拉最新 main
+2. `git checkout -b w3.1-validateInput` —— 按工作包编号开分支
+3. 改自己负责的文件 → `git add` → `git commit`
+4. `git push origin w3.1-validateInput` —— 推分支到 GitHub
+5. 在 GitHub 开 Pull Request，请求合并进 main
+6. 检查通过后 merge 进 main（A 或组长审）
+7. 其他人 `git pull` 拉到最新
+
+**好处**：main 永远可运行；别人的改动不会突然打断你。**代价**：比直接提交多几步。
+
+### 8.4 命名与提交规范
+
+- 分支名：`w{编号}-{简述}`，如 `w3.1-validateInput`、`w6.1-extract`
+- 提交信息：`动词: 说明`，如 `feat: plan.mjs 加 esports 枚举`、`test: format 校验 20 条用例`
+- 任何 merge 前先跑 `node --test`，全绿再合
+
+### 8.5 冲突处理
+
+- 每人只改自己的文件，冲突少见。
+- 遇冲突：`git pull` 后手动解决冲突标记，或找文件负责人协调。
 
 ---
 
