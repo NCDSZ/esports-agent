@@ -1,0 +1,25 @@
+# 第三方参考仓库（clone 来的，不入本仓库）
+EKAM_/
+campus-event-planner/
+dev-event-organizer-skills/
+
+# 密钥与本地配置（extract.py 将来会用 LLM key，绝不能提交）
+.env
+.env.*
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# 系统/临时文件
+.DS_Store
+Thumbs.db
+~$*.xlsx
+~$*.docx
+~$*.pptx
